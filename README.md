@@ -587,3 +587,10 @@ Datasets
 
 Each dataset is distributed under its own license by its authors. This repository does
 not redistribute any data.
+
+## Contact
+
+**Francesco Grimaldi** 
+
+[![Email](https://img.shields.io/badge/Email-francesco.grimaldi3@unina.it-D14836?logo=gmail&logoColor=white)](mailto:francesco.grimaldi3@unina.it)
+[![Email](https://img.shields.io/badge/Email-fr.grimaldi@outlook.com-D14836?logo=gmail&logoColor=white)](mailto:fr.grimaldi@outlook.com)
